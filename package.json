@@ -1,0 +1,17 @@
+{
+  "name": "exelyon-codex-ready-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exelyon Group site with Netlify Functions and an AI intake endpoint",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo \"Static site - no build step required\"",
+    "serve": "npx serve ."
+  },
+  "dependencies": {
+    "openai": "^5.12.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
